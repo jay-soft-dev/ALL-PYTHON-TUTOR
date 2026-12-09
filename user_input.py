@@ -1,6 +1,6 @@
-name=input('enter your name: ')
-print('student name is:',name)
-exit()
+# name=input('enter your name: ')
+# print('student name is:',name)
+# exit()
 
 
 name=input('enter your name: ')
@@ -10,4 +10,5 @@ roll_no=input('enter your roll number: ')
 
 print('student name is:',name)
 print('student age is:',age)
-print('student roll number is:',roll_no)
+print('student roll number is:',roll_no)    
+exit()
