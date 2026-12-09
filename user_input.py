@@ -8,9 +8,12 @@
 name=input('enter your name: ')
 age=input('enter your age: ')  
 roll_no=input('enter your roll number: ')
+clean_name = name.strip()
+clean_age = age.strip()
+clean_roll_no = roll_no.strip()
 
 # printing statements
-print('student name is:',name)
-print('student age is:',age)
-print('student roll number is:',roll_no)    
+print('student name is:',clean_name)
+print('student age is:',clean_age)
+print('student roll number is:',clean_roll_no)    
 exit()
