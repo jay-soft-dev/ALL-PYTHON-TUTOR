@@ -4,9 +4,9 @@ grade = student_result_grade.strip().upper()
 if grade =="A":
     print("Excellent")
 
-elif grade =="B":
-    print("good")
-
+else:
+    if grade =="B":
+        print("good")
     elif grade =="C":
         print("Average")
 
