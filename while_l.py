@@ -4,10 +4,10 @@ while i < 5:
     i = i + 1
 
 
-# k = 0
-# while k > 3:
-#     print(k)
-#     k = k - 1
+k = 0
+while k > 3:
+    print(k)
+    k = k - 1
 
 
 # m = 0
