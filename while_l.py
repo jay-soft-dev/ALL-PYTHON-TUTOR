@@ -10,10 +10,10 @@ while k > 3:
     k = k - 1
 
 
-# m = 0
-# while m >= 3:
-#     print(m)
-#     m = m - 1
+m = 0
+while m >= 3:
+    print(m)
+    m = m - 1
 
 
 # h = 0
