@@ -1,11 +1,11 @@
-i=0
-while i < 10:
-    print(i)
-    i = i + 1
+# i=0
+# while i < 10:
+#     print(i)
+#     i = i + 1
 
-    continue
-    print(value)  
-    break 
+#     continue
+#     print(value)  
+#     break 
 
 
 
@@ -18,10 +18,10 @@ while i < 10:
 #         break 
 
 
-# i = 0
+i = 0
 
-# while i < 5:
-#     i += 1
-#     if i == 3:
-#         continue   # 3 print hot nahi, pudhcha round chalto
-#     print("Value:", i)
+while i < 5:
+    i += 1
+    if i == 3:
+        continue   # 3 print hot nahi, pudhcha round chalto
+    print("Value:", i)
