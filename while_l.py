@@ -16,10 +16,10 @@ while m >= 3:
     m = m - 1
 
 
-# h = 0
-# while h <= 3:
-#     print(h)
-#     h = h + 1
+h = 0
+while h <= 3:
+    print(h)
+    h = h + 1
 
 
 # a = 0
