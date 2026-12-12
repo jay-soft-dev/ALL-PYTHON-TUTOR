@@ -1,6 +1,6 @@
-# cities=["pune","mumbai","delhi","bangalore","chennai"]
-# cities.append("Nagpur")
-# print(cities[2])
+cities=["pune","mumbai","delhi","bangalore","chennai"]
+cities.append("Nagpur")
+print(cities[2])
 
 
 # cities=["pune","mumbai","delhi","bangalore","chennai"]
@@ -16,7 +16,7 @@
 # print("total products are:",len(products_names))
 
 
-prices=["10000","20000","30000","40000"]
-prices.append("50000")
-for price in prices:
-    print(price)
+# prices=["10000","20000","30000","40000"]
+# prices.append("50000")
+# for price in prices:
+#     print(price)
