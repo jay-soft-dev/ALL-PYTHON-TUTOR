@@ -12,8 +12,8 @@ for city in cities:
 name=["jay", "rahul", "priya", "saurabh"]
 print(name[0])
 
-# products_names=["tv","mobile","laptop","fridge"]
-# print("total products are:",len(products_names))
+products_names=["tv","mobile","laptop","fridge"]
+print("total products are:",len(products_names))
 
 
 # prices=["10000","20000","30000","40000"]
