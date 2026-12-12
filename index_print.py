@@ -3,10 +3,10 @@ cities.append("Nagpur")
 print(cities[2])
 
 
-# cities=["pune","mumbai","delhi","bangalore","chennai"]
-# cities.append("Nagpur")
-# for city in cities:
-#     print(city)
+cities=["pune","mumbai","delhi","bangalore","chennai"]
+cities.append("Nagpur")
+for city in cities:
+    print(city)
 
 
 # name=["jay", "rahul", "priya", "saurabh"]
