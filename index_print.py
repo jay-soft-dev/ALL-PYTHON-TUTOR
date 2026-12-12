@@ -16,7 +16,7 @@ products_names=["tv","mobile","laptop","fridge"]
 print("total products are:",len(products_names))
 
 
-# prices=["10000","20000","30000","40000"]
-# prices.append("50000")
-# for price in prices:
-#     print(price)
+prices=["10000","20000","30000","40000"]
+prices.append("50000")
+for price in prices:
+    print(price)
