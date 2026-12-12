@@ -1,6 +1,6 @@
-# cities=["pune","mumbai","delhi","bangalore","chennai"]
-# cities.append("Nagpur")
-# print(cities[2])
+cities=["pune","mumbai","delhi","bangalore","chennai"]
+cities.append("Nagpur")
+print(cities[2])
 
 
 cities=["pune","mumbai","delhi","bangalore","chennai"]
