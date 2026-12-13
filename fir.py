@@ -1,12 +1,14 @@
+# def weight_check(weight):
+#     if weight <= 55:
+#         return "Underweight"
+#     elif weight < 65:
+#         return "Normal weight"
+#     elif weight <= 75:
+#         return "Overweight"
+#     else:
+#         return "Obese"
 
-# first loop 
-for i in range(10):
-    print(i)
-
-# second loop
- for j in range(5):
-        print(j)
-
-## third loop
- for a in range(1, 4):
-            print(a)
+# print(weight_check(55))
+# print(weight_check(62))
+# print(weight_check(70))
+# print(weight_check(85))
