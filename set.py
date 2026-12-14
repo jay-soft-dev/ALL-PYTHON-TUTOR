@@ -1,9 +1,9 @@
-# books = {"The Great Gatsby", "1984", "To Kill a Mockingbird"}
-# print(books)
+books = {"The Great Gatsby", "1984", "To Kill a Mockingbird"}
+print(books)
 
-# books.add("English")
-# print(books)
-# print("The Great Gatsby" in books)  # Output: True
+books.add("English")
+print(books)
+print("The Great Gatsby" in books)  # Output: True
 
 
 Set madhe fakt unique values (colon : nahi)
