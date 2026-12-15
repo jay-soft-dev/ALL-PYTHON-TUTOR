@@ -7,9 +7,9 @@ for i in range(10):
  for j in range(5):
         print(j)
 
-# ## third loop
-#  for a in range(1, 4):
-#             print(a)
+## third loop
+ for a in range(1, 4):
+            print(a)
 
 
 # def get_grade_status(grade):
