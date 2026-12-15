@@ -12,15 +12,15 @@ for i in range(10):
             print(a)
 
 
-# def get_grade_status(grade):
-#     grade = grade.strip().upper()
-#     if grade == "A":
-#         return "Excellent"
-#     elif grade == "B":
-#         return "Good"
-#     elif grade == "C":
-#         return "Average"
-#     else:
-#         return "Check / Invalid"
+def get_grade_status(grade):
+    grade = grade.strip().upper()
+    if grade == "A":
+        return "Excellent"
+    elif grade == "B":
+        return "Good"
+    elif grade == "C":
+        return "Average"
+    else:
+        return "Check / Invalid"
 
-# print(get_grade_status("a"))
+print(get_grade_status("a"))
