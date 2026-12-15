@@ -1,7 +1,7 @@
 
-# # first loop 
-# for i in range(10):
-#     print(i)
+# first loop 
+for i in range(10):
+    print(i)
 
 # # second loop
 #  for j in range(5):
