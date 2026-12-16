@@ -1,8 +1,8 @@
 try:
-    result = 20%5
+    result = 20 % 0
 except ZeroDivisionError:
  print("invlaide value")
 else:
  print("result:",result)
 finally:
- print("operatino is complite")
+ print("operation done")
