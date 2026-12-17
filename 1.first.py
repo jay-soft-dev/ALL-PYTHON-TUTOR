@@ -1,2 +1,2 @@
-# १. स्वतःचे नाव आणि वय प्रिंट करणे
+#hello printing
 print("hello")
