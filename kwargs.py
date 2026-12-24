@@ -1,4 +1,4 @@
-def info(**kwargs):
-    print(kwargs)
+# def info(**kwargs):
+#     print(kwargs)
 
-info(name="Jay", age=19)
+# info(name="Jay", age=19)
