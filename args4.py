@@ -3,5 +3,5 @@ def teachers(*args):
       print(item)
 
 
-teachers_name = ["gaur madam","thorat sir","dhanawade sir"]
+teachers_name = ["thorat sir","dhanawade sir"]
 teachers(*teachers_name)
