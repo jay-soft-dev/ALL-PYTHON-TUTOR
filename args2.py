@@ -1,5 +1,5 @@
-# def students_names(*args):
-#     print(args)
+def students_names(*args):
+    print(args)
 
-#     name = ["jay", "prakash", "ajay", "shubham"]
-#     students_names(*name)
+    name = ["jay", "prakash", "ajay", "shubham"]
+    students_names(*name)
