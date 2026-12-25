@@ -3,5 +3,5 @@ def jay(*args):
         print(item)
    
 
-pawar = ["jay", "chandrakant", "pawar"]
-jay(*pawar)
+names = ["jay", "rahul", "aryan"]
+jay(*names)
