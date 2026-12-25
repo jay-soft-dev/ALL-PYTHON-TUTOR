@@ -1,7 +1,7 @@
-def jay(*args):
-    for item in args:
-        print(item)
+# def jay(*args):
+#     for item in args:
+#         print(item)
    
 
-names = ["jay", "rahul", "aryan"]
-jay(*names)
+# names = ["jay", "rahul", "aryan"]
+# jay(*names)
