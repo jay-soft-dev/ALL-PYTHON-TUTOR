@@ -3,4 +3,4 @@ def log_expense(title, *amounts, **meta):
     print("Total:", sum(amounts))
     print("Extra:", meta)
 
-log_expense("Trip", 120, 80, 50, city="PUNE", mode="metro")
+log_expense("Trip", 120, 80, 50, city="pune", mode="metro")
