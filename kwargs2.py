@@ -1,3 +1,3 @@
-# def tree(**kwargs):
-#     print(kwargs)
-# tree(name="mango_tree",)
+def tree(**kwargs):
+    print(kwargs)
+tree(name="mango_tree",)
