@@ -1,5 +1,5 @@
-# names = ["Jay", "Saurabh", "Ajay"]
-# scores = [85, 90, 78]
+names = ["Jay", "Saurabh", "Ajay"]
+scores = [85, 90, 78]
 
-# for name, score in zip(names, scores):
-#     print(f"{name}: {score}")
+for name, score in zip(names, scores):
+    print(f"{name}: {score}")
