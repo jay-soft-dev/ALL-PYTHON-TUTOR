@@ -1,0 +1,47 @@
+[
+  {
+    "item": "chai",
+    "amount": 20,
+    "category": "food"
+  },
+  {
+    "item": "bus",
+    "amount": 80,
+    "category": "travel"
+  },
+  {
+    "item": "lunch",
+    "amount": 150,
+    "category": "food"
+  },
+  {
+    "item": "chai",
+    "amount": 20,
+    "category": "food"
+  },
+  {
+    "item": "bus",
+    "amount": 80,
+    "category": "travel"
+  },
+  {
+    "item": "lunch",
+    "amount": 150,
+    "category": "food"
+  },
+  {
+    "item": "chai",
+    "amount": 10,
+    "category": "food"
+  },
+  {
+    "item": "bus",
+    "amount": 550,
+    "category": "travel"
+  },
+  {
+    "item": "lunch",
+    "amount": 550,
+    "category": "food"
+  }
+]
