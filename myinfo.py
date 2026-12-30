@@ -1,7 +1,7 @@
 myinfo={
     "my name" : "Jay pawar",
     "college name": "ASM CSIT",
-    "course name": "BCA SCI",
+    "course name": "BCASCI",
     "year": "2025"
 
 }
