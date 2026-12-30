@@ -1,6 +1,6 @@
 place={
     "number_one_place": "aalndi",
-    "number_two_place": "pune"
+    "number_two_place": "mumbai"
 }
 
 print(place["number_one_place"])
