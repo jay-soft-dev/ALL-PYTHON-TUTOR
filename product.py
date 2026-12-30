@@ -1,5 +1,5 @@
 product ={
-    "name": "refrigerator",
+    "name": "laptop",
     "price": 500,
     "in_stock": True,
 }
