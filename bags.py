@@ -1,5 +1,5 @@
 bages ={
-    "bages_brand": "Nike",
+    "bages_brand": "puma",
     "bages_color": "Black",
     "bages_size": "Medium"
 }
