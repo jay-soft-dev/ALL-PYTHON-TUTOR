@@ -5,7 +5,7 @@ product ={
 }
 
 product["price"] = 450  # Update the price
-product["brand"] = "Samsung"  # Add a new key-value pair
+product["brand"] = "oppo"  # Add a new key-value pair
 
 print(product["name"])  # Output: refrigerator
 print(product["price"])  # Output: 450
