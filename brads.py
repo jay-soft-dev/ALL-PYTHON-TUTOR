@@ -1,6 +1,6 @@
 gadgets = {
     "gadgets_brand": "Apple",
-    "gadgets_color": "Silver",
+    "gadgets_color": "white",
     "gadgets_size": "Large",
     "gadgets_weight": "1000g"
 }
