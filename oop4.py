@@ -1,6 +1,6 @@
 class Expense:
     def __init__(self, item: str, amount: float, category: str = "general"):
-        if amount <= 0:
+        if amount <= 1:
             raise ValueError("Amount must be greater than 0")
         self.item = item.strip()
         self.amount = amount
