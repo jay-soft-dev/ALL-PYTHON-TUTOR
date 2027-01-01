@@ -16,6 +16,6 @@ class Expense:
     def __str__(self) -> str:
         return f"{self.item} ({self.category}) - ₹{self.amount}"
 
-e1 = Expense("green tea", 20, "food")
+e1 = Expense("green tea", 500, "food")
 print(e1)            
 print(e1.to_dict())  
