@@ -6,7 +6,7 @@ class product:
     def __str__(self):
         return f"{self.item} = {self.amount}"
 
-e1 = product ("TV", 200000)
+e1 = product ("bike", 200000)
 e2 = product ("refrigetor", 50000)
  
 print(e1)
