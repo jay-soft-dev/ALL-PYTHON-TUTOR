@@ -17,5 +17,5 @@ class Expense:
         return f"{self.item} ({self.category}) - ₹{self.amount}"
 
 e1 = Expense("green tea", 20, "food")
-print(e1)            # chai (food) - ₹20
-print(e1.to_dict())  # {'item': 'chai', 'amount': 20, 'category': 'food'}
+print(e1)            
+print(e1.to_dict())  
