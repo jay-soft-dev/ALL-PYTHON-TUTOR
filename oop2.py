@@ -7,7 +7,7 @@ class product:
         return f"{self.item} = {self.amount}"
 
 e1 = product ("TV", 200000)
-e2 = product ("PHONE", 50000)
+e2 = product ("refrigetor", 50000)
  
 print(e1)
 print(e2)
