@@ -6,7 +6,7 @@ class Expense:
     def __str__(self):
         return f"{self.item} = ₹{self.amount}"
 
-e1 = Expense("GREEN TEA", 20)
+e1 = Expense("TEA", 20)
 e2 = Expense("train", 80)
 
 print(e1)  # chai = ₹20
