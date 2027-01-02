@@ -4,9 +4,9 @@ product ={
     "in_stock": True,
 }
 
-product["price"] = 450  # Update the price
-product["brand"] = "oppo"  # Add a new key-value pair
+product["price"] = 450  
+product["brand"] = "samsung"  
 
-print(product["name"])  # Output: refrigerator
-print(product["price"])  # Output: 450
-print(product["brand"])  # Output: Samsung
+print(product["name"])  
+print(product["price"])  
+print(product["brand"]) 
