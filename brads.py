@@ -1,14 +1,14 @@
 gadgets = {
     "gadgets_brand": "Apple",
-    "gadgets_color": "white",
+    "gadgets_color": "black",
     "gadgets_size": "Large",
     "gadgets_weight": "500g"
 }
-gadgets["gadgets_price"] = 999  # Add a new key-value pair for price)
+gadgets["gadgets_price"] = 999  
 
 print(gadgets["gadgets_brand"])
 print(gadgets["gadgets_color"])
-print(gadgets.get("gadgets_size"))  # Using get() method with default value
-print(gadgets.get("gadgets_weight"))  # Using get()
+print(gadgets.get("gadgets_size"))  
+print(gadgets.get("gadgets_weight"))  
 
-print(len(gadgets))  # Output: 5 (number of key-value pairs in the dictionary)
+print(len(gadgets)) 
