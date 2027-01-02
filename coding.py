@@ -1,6 +1,6 @@
 code_lang={
-    "core lang": "c",
-    "core lang 2": "cpp",
+    "core lang": "C",
+    "core lang 2": "CPP",
     "core lang 3": "python",
     "web lang": "HTML",
     "web style lang": "CSS",
