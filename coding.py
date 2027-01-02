@@ -3,8 +3,8 @@ code_lang={
     "core lang 2": "cpp",
     "core lang 3": "python",
     "web lang": "HTML",
-    "web style lang": "css",
-    "backend lang": "js"
+    "web style lang": "CSS",
+    "backend lang": "JS"
 }
 code_lang["web lang"]="HTML,HTML5,"
 code_lang["backend lang"]="js,nods.j,tailwad"
