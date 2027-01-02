@@ -2,7 +2,7 @@ gadgets = {
     "gadgets_brand": "Apple",
     "gadgets_color": "white",
     "gadgets_size": "Large",
-    "gadgets_weight": "1000g"
+    "gadgets_weight": "500g"
 }
 gadgets["gadgets_price"] = 999  # Add a new key-value pair for price)
 
