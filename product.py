@@ -4,7 +4,7 @@ product ={
     "in_stock": True,
 }
 
-product["price"] = 450  
+product["price"] = 100000 
 product["brand"] = "samsung"  
 
 print(product["name"])  
